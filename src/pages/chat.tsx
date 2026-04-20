@@ -28,7 +28,7 @@ interface EngineConfig {
   label: string;
   color: string;
   glow: string;
-  icon: React.ComponentType<{ className?: string }>;
+  icon: React.ComponentType<{ className?: string; style?: React.CSSProperties }>;
   description: string;
 }
 
