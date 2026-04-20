@@ -1,0 +1,30 @@
+# node_modules
+node_modules/
+
+# local env files
+.env
+.env.*
+!.env.example
+
+# Archives and Tmp
+*.tar.gz
+*.zip
+openbrain-vercel-deploy (3)/
+exclude_list.txt
+
+# Build artifacts
+dist/
+build/
+.vercel
+.next/
+.cache
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
